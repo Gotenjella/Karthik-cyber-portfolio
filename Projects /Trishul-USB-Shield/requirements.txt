@@ -1,3 +1,4 @@
-# Python 3 required
-# Windows operating system required
-# Third-party dependencies to be verified against source code.
+# No third-party Python packages required.
+# Python 3 with Tkinter support.
+# Windows operating system.
+# Administrator privileges required for USB access control.
