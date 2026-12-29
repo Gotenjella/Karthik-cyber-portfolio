@@ -71,6 +71,13 @@ The application provides administrators with USB access management, user authent
 - Insider threat risk reduction
 - Security monitoring and auditing
 
+## Project Documentation
+
+- [Project Report](Documentation/PROJECT%20REPORT%20final.pdf)
+- [Project Presentation](Documentation/TRISHUL_USB_SHIELD_Presentation.pdf)
+- [Application Screenshots](Screenshots.pdf)
+- [Source Code](TRISHUL_USB_SHIELD.py)  
+
 ## Limitations
 
 - Designed for Windows operating systems.
