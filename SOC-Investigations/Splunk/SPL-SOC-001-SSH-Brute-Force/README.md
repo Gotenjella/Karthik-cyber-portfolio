@@ -135,11 +135,11 @@ No successful authentication from the investigated source IP was observed in the
 
 ## Investigation Evidence
 
-- [Complete Incident Report](Incident_Report.pdf)
+- [Complete Incident Report](SPL-SOC-001_Incident_Investigation_Report.pdf)
 
 ## Investigation Report
 
-[View Complete Incident Investigation Report](Incident_Report.pdf)
+[View Complete Incident Investigation Report](SPL-SOC-001_Incident_Investigation_Report.pdf)
 
 The report includes:
 
