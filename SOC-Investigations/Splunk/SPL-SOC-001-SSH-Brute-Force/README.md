@@ -136,7 +136,22 @@ No successful authentication from the investigated source IP was observed in the
 ## Investigation Evidence
 
 - [Complete Incident Report](Incident_Report.pdf)
-- [Investigation Screenshots](Screenshots/)
+
+## Investigation Report
+
+[View Complete Incident Investigation Report](Incident_Report.pdf)
+
+The report includes:
+
+- Incident overview
+- SPL queries and results
+- Investigation screenshots
+- Targeted servers and usernames
+- Attack timeline and visualization
+- Threat intelligence findings
+- Incident classification and severity
+- Recommended response actions
+- Investigation conclusion
 
 ## Disclaimer
 
